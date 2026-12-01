@@ -18,5 +18,7 @@ avid enjoyer of strategy games, and a few of my favorites include
 *[Betrayal at House on the Hill](https://en.wikipedia.org/wiki/Betrayal_at_House_on_the_Hill)*, 
 and *[Secret Hitler](https://en.wikipedia.org/wiki/Secret_Hitler)*.
 
+Since moving to Boulder, I've picked up gym and sport climbing, specifically top rope. I am currently working towards lead climbing.
+
 When the weather is nice, you can often find me swinging in a hammock; when the weather is not so 
 nice, I might be found tent or cabin camping. 

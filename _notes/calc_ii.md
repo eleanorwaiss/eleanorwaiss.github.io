@@ -1,5 +1,5 @@
 ---
-permalink: /notes/calcii/
+permalink: /teaching/calcii/
 title: "Calculus II"
 author_profile: true
 redirect_from: 
@@ -8,8 +8,13 @@ redirect_from:
   - /calcii/
   - /calcii.html
 ---
-Here are my notes for use with MA107 Calculus II as taught at Butler University. This collection is in-progress, and will be periodically updated in the coming months as I create these resources.
 
+This page is under development.
+
+## Prerequsites:
+- An understanding of the material in Calculus I. In particular, students should know basic properties of limits, derivatives, and integrals; how to compute several examples of the previous; geometric interpretations and applications of the previous.
+
+## Miscellenae
 * [Integration Techniques: U-Sub and Integration by Parts](\files\calcii\integration_techniques_1.pdf) (299 KB)
 * [Integration Applications: Volumes by Slicing Example](\files\calcii\volumes_slicing.pdf) (230 KB)
 * [Integration Applications: Trigonometric Example](\files\calcii\trig_integration_ex.pdf) (163 KB)

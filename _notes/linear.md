@@ -1,12 +1,19 @@
 ---
-permalink: /notes/linear/
+permalink: /teaching/linear/
 title: "Linear Algebra"
 author_profile: true
 redirect_from: 
   - /linear/
   - /linear.html
 ---
-Here are my notes taken from MA310 Linear Algebra, Spring 2024 at Butler University. Note that this collection is incomplete, as I will only be posting things from 3.1 onward.
+
+## Prerequsites:
+- An understanding of the material in Calculus II. No knowledge of proof writing or functions from an abstract perspective is assumed.
+
+## Butler University
+Here are my notes taken from MA310 Linear Algebra, Spring 2024 at Butler University by Scott Kaschner. Note that this collection is incomplete, as I have only posting things from 3.1 onward. 
+
+Textbook: [Linear Transformations on Vector Spaces](https://pressbooks.palni.org/lineartransformationsonvectorspaces/) by Kaschner and Russell, 1st edition.
 
 * [26 Feb 2024: 3.1 Linear Functions](\files\linear\3_1_Linear_Functions.pdf) (2.11 MB)
 * [28 Feb 2024: 3.2 Isomorphisms](\files\linear\3_2_Isomorphisms.pdf) (2.07 MB)
