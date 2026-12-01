@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Eleanor Waiss"
   avatar           : "headshot_2025.jpg"
-  bio              : "Mathematics PhD Student, with research interests in complex dynamics and fractal geometry."
+  bio              : "Math PhD student. I hang hammocks, climb rocks, and study dynamics."
   pronouns         : "she/her"
   location         : "Boulder, CO USA"
   employer         : #University of Colorado Boulder
@@ -177,7 +177,7 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: false
+    output: true
     permalink: /:collection/:path/
   publications:
     output: true
@@ -189,7 +189,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   notes:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
