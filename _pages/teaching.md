@@ -46,10 +46,10 @@ Unless otherwise noted, this work is licensed under <a href="https://creativecom
 
 Found an error? Email me! first dot last struedel colorado dot edu.
 
-- [Calculus I](\teaching\calci)
-- [Calculus II](\teaching\calcii)
-- [Linear Algebra](\teaching\linear)
-- [Differential Equations](\teaching\diffeq)
+- [Calculus I](\notes\calci)
+- [Calculus II](\notes\calcii)
+- [Linear Algebra](\notes\linear)
+- [Differential Equations](\notes\diffeq)
 - *[Numerical Analysis](\files\numerical.pdf) (22.0 MB)
 
 *This is a single file of course notes, not a fleshed out directory of topics.
