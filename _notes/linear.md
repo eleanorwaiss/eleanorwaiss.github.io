@@ -1,5 +1,5 @@
 ---
-permalink: /teaching/linear/
+permalink: /notes/linear/
 title: "Linear Algebra"
 author_profile: true
 redirect_from: 

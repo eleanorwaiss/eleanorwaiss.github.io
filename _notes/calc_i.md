@@ -1,5 +1,5 @@
 ---
-permalink: /teaching/calci/
+permalink: /notes/calci/
 title: "Calculus I"
 author_profile: true
 redirect_from: 

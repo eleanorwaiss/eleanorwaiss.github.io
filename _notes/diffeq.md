@@ -1,5 +1,5 @@
 ---
-permalink: /teaching/diffeq/
+permalink: /notes/diffeq/
 title: "Differential Equations"
 author_profile: true
 redirect_from: 
