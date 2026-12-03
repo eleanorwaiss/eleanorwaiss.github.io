@@ -186,10 +186,10 @@ collections:
     output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
   notes:
-    output: false
+    output: true
     permalink: /:collection/:path/
 
 
