@@ -26,6 +26,11 @@ layout: compress
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
+	{% if page.url == "/" %}
+      <div class="full-banner">
+        <img src="{{ base_path }}/images/banner.jpg" alt="Banner">
+      </div>
+    {% endif %}
 
     {{ content }}
 
