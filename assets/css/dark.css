@@ -1,0 +1,119 @@
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .masthead,
+html[data-theme="dark"] .initial-content,
+html[data-theme="dark"] .page,
+html[data-theme="dark"] .sidebar,
+html[data-theme="dark"] .author__urls,
+html[data-theme="dark"] .greedy-nav,
+html[data-theme="dark"] .greedy-nav .hidden-links {
+  background-color: #1b1d1f;
+  color: #e0e0e0;
+}
+
+html[data-theme="dark"] .page__footer {
+  background-color: #141517;
+  color: #aaa;
+}
+
+html[data-theme="dark"] h1, html[data-theme="dark"] h2,
+html[data-theme="dark"] h3, html[data-theme="dark"] h4,
+html[data-theme="dark"] h5, html[data-theme="dark"] h6,
+html[data-theme="dark"] .page__title,
+html[data-theme="dark"] .archive__item-title,
+html[data-theme="dark"] .author__name,
+html[data-theme="dark"] .greedy-nav a,
+html[data-theme="dark"] .masthead__menu-item a {
+  color: #f2f2f2;
+}
+
+html[data-theme="dark"] a { color: #7ec8e3; }
+html[data-theme="dark"] a:hover { color: #b5e3f3; }
+
+html[data-theme="dark"] .masthead,
+html[data-theme="dark"] hr,
+html[data-theme="dark"] table,
+html[data-theme="dark"] th,
+html[data-theme="dark"] td {
+  border-color: #3a3d40;
+}
+
+html[data-theme="dark"] code,
+html[data-theme="dark"] pre,
+html[data-theme="dark"] .highlight,
+html[data-theme="dark"] blockquote {
+  background-color: #26292c;
+  color: #e0e0e0;
+}
+
+html[data-theme="dark"] .btn,
+html[data-theme="dark"] .author__urls-wrapper button {
+  background-color: #2c3033;
+  color: #e0e0e0;
+}
+
+/* The toggle button itself */
+.theme-switch {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+  color: #494e52; /* match your nav link color */
+}
+
+html[data-theme="dark"] .theme-switch {
+  color: #e0e0e0;
+}
+
+/* hide the real checkbox but keep it keyboard-accessible */
+.theme-switch input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.theme-switch__track {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: 42px;
+  height: 20px;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+}
+
+.theme-switch__thumb {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease;
+}
+
+.theme-switch__thumb svg {
+  width: 12px;
+  height: 12px;
+}
+
+.theme-switch input:checked + .theme-switch__track .theme-switch__thumb {
+  transform: translateX(22px);
+}
+
+/* show the sun in light mode, the moon in dark mode */
+.theme-switch .icon-moon { display: none; }
+.theme-switch input:checked + .theme-switch__track .icon-sun { display: none; }
+.theme-switch input:checked + .theme-switch__track .icon-moon { display: block; }
+
+.theme-switch input:focus-visible + .theme-switch__track {
+  outline: 2px solid #7ec8e3;
+  outline-offset: 2px;
+}
