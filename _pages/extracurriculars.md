@@ -20,5 +20,8 @@ and *[Secret Hitler](https://en.wikipedia.org/wiki/Secret_Hitler)*.
 
 Since moving to Boulder, I've picked up gym and sport climbing, specifically top rope. I am currently working towards lead climbing.
 
+<img src="../images/climbing/court_and_andrew.jpg" alt="Two friends at Avalon in Boulder Canyon" width="500"/>
+<img src="../images/climbing/alex_through_trees.jpg" alt="This looked photogenic at the time" width="200"/>
+
 When the weather is nice, you can often find me swinging in a hammock; when the weather is not so 
 nice, I might be found tent or cabin camping. 
